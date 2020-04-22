@@ -5,41 +5,79 @@
 | -------------    |:-----------:| -----  |
 | `id`             | integer     | not null, primary key|
 | `username`       | string      | not null, indexed, unique|
+| `first_name`     | string      | not null, indexed|
+| `last_name`      | string      | not null, indexed|
 | `email`          | string      | not null, indexed, unique|
+| `bio`            | text        | |
+| `location`       | string      | |
 | `session_token`  | string      | not null, indexed, unique|
 | `password_digest`| string      | not null |
 | `created_at`     | datetime    | not null |
 | `updated_at`     | datetime    | not null |
 * index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+* index on `[:first_name, :last_name]`
+* index on `[:email, :session_token], unique: true`
+
+## `followings`
+| column name      | datatype    | details|
+| -------------    |:-----------:| -----  |
+| `id`             | integer     | not null, primary key|
+| `follower_id`    | integer     | not null, indexed, foreign key|
+| `followed_id`    | integer     | not null, indexed, foreign key|
+| `created_at`     | datetime    | not null |
+| `updated_at`     | datetime    | not null |
+* `follower_id` references `users`
+* `followed_id` references `users`
+* index on `[:follower_id, :followed_id]`
 
 ## `boards`
 | column name      | datatype    | details|
 | -------------    |:-----------:| -----  |
 | `id`             | integer     | not null, primary key|
 | `user_id`        | integer     | not null, indexed, foreign key|
-| `name`           | string      | not null, indexed, unique |
+| `name`           | string      | not null, indexed|
 | `description`    | text        |  |
-| `category`       | string      |  |
+| `date_start`     | datetime    |  |
+| `date_end`       | datetime    |  |
 | `created_at`     | datetime    | not null |
 | `updated_at`     | datetime    | not null |
 * `user_id` references `users`
-* index on `user_id, unique: true`
-* index on `name, unique: true`
+* index on `[:user_id, :name]`
 
 ## `pins`
 | column name      | datatype    | details|
 | -------------    |:-----------:| -----  |
 | `id`             | integer     | not null, primary key|
 | `user_id`        | integer     | not null, indexed, foreign key|
-| `board_id`       | integer     | not null, foreign key|
-| `title`          | string      | not null, indexed, unique |
+| `title`          | string      | not null, indexed|
 | `description`    | text        |  |
-| `link`           | string      |  |
+| `link`           | text        |  |
 | `created_at`     | datetime    | not null |
 | `updated_at`     | datetime    | not null |
 * `user_id` references `users`
+* index on `[:user_id, :title]`
+
+## `board_pins`
+| column name      | datatype    | details|
+| -------------    |:-----------:| -----  |
+| `id`             | integer     | not null, primary key|
+| `board_id`       | integer     | not null, indexed, foreign key|
+| `pin_id`         | integer     | not null, indexed, foreign key|
+| `created_at`     | datetime    | not null |
+| `updated_at`     | datetime    | not null |
 * `board_id` references `boards`
-* index on `user_id, unique: true`
-* index on `title, unique: true`
+* `pin_id` references `pins`
+* index on `[:board_id, :pin_id]`
+
+## `comments`
+| column name      | datatype    | details|
+| -------------    |:-----------:| -----  |
+| `id`             | integer     | not null, primary key|
+| `user_id`        | integer     | not null, indexed, foreign key|
+| `pin_id`         | integer     | not null, indexed, foreign key|
+| `content`        | text        | not null |
+| `created_at`     | datetime    | not null |
+| `updated_at`     | datetime    | not null |
+* `user_id` references `users`
+* `pin_id` references `pins`
+* index on `[:user_id, :pin_id]`
