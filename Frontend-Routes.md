@@ -9,7 +9,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/`
     * `Home`
 * `/login`
-    * `SignupForm`
+    * `SigninForm`
 * `/signup`
     * `SessionForm`
 * `/feed`
@@ -18,7 +18,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/users/:userId`
     * `Profile`
     * `BoardIndex`
-        * `Board`
+        * `BoardShow`
     * `PinIndex`
         * `PinIndexItem`
 * `/boards/new`
