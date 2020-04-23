@@ -20,7 +20,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `BoardIndex`
         * `Board`
     * `PinIndex`
-        *`PinIndexItem`
+        * `PinIndexItem`
 * `/boards/new`
     * `BoardForm`
 * `/boards/:boardId`
