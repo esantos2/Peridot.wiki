@@ -1,4 +1,5 @@
 Welcome to the Peridot wiki!
 
-* [Sample State](https://github.com/Arctive/Peridot/wiki/Sample-State)
 * [Schema](https://github.com/Arctive/Peridot/wiki/schema)
+* [Sample State](https://github.com/Arctive/Peridot/wiki/Sample-State)
+* [Frontend Routes](https://github.com/Arctive/Peridot/wiki/Frontend-Routes)
