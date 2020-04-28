@@ -14,7 +14,7 @@
                 username: "man_of_steel"
             },
             2: {
-                bio: "Fighting doesn't make you a hero"
+                bio: "I am the man who can."
                 email: "qween@io"
                 first_name: "Diana"
                 gender: "female"
