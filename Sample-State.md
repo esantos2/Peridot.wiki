@@ -3,20 +3,26 @@
     entities: {
         users: {
             1: {
-                username: "man_of_steel",
-                first_name: "Clark",
-                last_name: "Kent",
-                email: "supes.io",
                 bio: "Just a simple farmer, nothing to see here."
-                location: "Smallville"
+                email: "notSoSuper@gmail.com"
+                first_name: "Clark"
+                gender: "male"
+                id: 1
+                language: "English"
+                last_name: "Kent"
+                region: "USA"
+                username: "man_of_steel"
             },
             2: {
-                username: "dark_knight",
-                first_name: "Bruce",
-                last_name: "Wayne",
-                email: "batBoy.io",
-                bio: "I'm rich."
-                location: "Gotham City"
+                bio: "Fighting doesn't make you a hero"
+                email: "qween@io"
+                first_name: "Diana"
+                gender: "female"
+                id: 2
+                language: "English"
+                last_name: "Prince"
+                region: "Themyscira"
+                username: "woman_of_wonder"
             }
         },
         followings: {
@@ -47,7 +53,7 @@
         loading: true/false
     },
     errors: {
-        login: ["Invalid username or password"]
+        session: ["Invalid username or password"]
     },
     session: { 
         currentUserId: 1
