@@ -7,7 +7,10 @@
 | `last_name`      | string      | not null, indexed|
 | `email`          | string      | not null, indexed, unique|
 | `bio`            | text        | |
-| `location`       | string      | |
+| `age`            | string      | not null |
+| `gender`         | string      | not null |
+| `language`       | string      | not null |
+| `region`         | string      | not null |
 | `session_token`  | string      | not null, indexed, unique|
 | `password_digest`| string      | not null |
 | `created_at`     | datetime    | not null |
