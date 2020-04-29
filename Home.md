@@ -1,6 +1,6 @@
 Welcome to the Peridot wiki!
 
-[Peridot Live Demo](https://peri-dot.herokuapp.com/#/)
+[Visit the site](https://peri-dot.herokuapp.com/#/)
 
 * [Schema](https://github.com/Arctive/Peridot/wiki/schema)
 * [Sample State](https://github.com/Arctive/Peridot/wiki/Sample-State)
