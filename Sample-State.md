@@ -5,58 +5,58 @@
             1: {
                 bio: "Just a simple farmer, nothing to see here."
                 email: "notSoSuper@gmail.com"
-                first_name: "Clark"
+                firstName: "Clark"
                 gender: "male"
                 id: 1
                 language: "English"
-                last_name: "Kent"
+                lastName: "Kent"
                 region: "USA"
                 username: "man_of_steel"
             },
             2: {
                 bio: "I am the man who can."
                 email: "qween@io"
-                first_name: "Diana"
+                firstName: "Diana"
                 gender: "female"
                 id: 2
                 language: "English"
-                last_name: "Prince"
+                lastName: "Prince"
                 region: "Themyscira"
                 username: "woman_of_wonder"
             }
         },
         followings: {
             1: {
-                follower_id: 2,
-                followed_id: 1
+                followerId: 2,
+                followedId: 1
             }
         },
         boards: {
             1: {
-                user_id: 1,
+                userId: 1,
                 name: "Country Life",
                 description: "Take a look into my normal life.",
-                date_start: 04-20-2020,
-                date_end: 05-01-2020
+                dateStart: 04-20-2020,
+                dateEnd: 05-01-2020
             }
         },
         pins: {
             1: {
-                user_id: 1,
+                userId: 1,
                 title: "Fields",
                 description: "Something nice to see outside",
                 link: ""
             }
         }
     },
-    ui: {
-        loading: true/false
-    },
     errors: {
         session: ["Invalid username or password"]
     },
     session: { 
         currentUserId: 1
+    },
+    ui: {
+        modal: "login"
     }
 }
 ```
