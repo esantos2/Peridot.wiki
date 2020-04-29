@@ -45,7 +45,7 @@
 | `created_at`     | datetime    | not null |
 | `updated_at`     | datetime    | not null |
 * `user_id` references `users`
-* index on `[:user_id, :name]`
+* index on `[:user_id, :name], unique: true`
 
 ## `pins`
 | column name      | datatype    | details|
@@ -58,7 +58,7 @@
 | `created_at`     | datetime    | not null |
 | `updated_at`     | datetime    | not null |
 * `user_id` references `users`
-* index on `[:user_id, :title], unique: true`
+* index on `[:user_id, :title]`
 
 ## `board_pins`
 | column name      | datatype    | details|
