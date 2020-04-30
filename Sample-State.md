@@ -50,7 +50,8 @@
         }
     },
     errors: {
-        session: ["Invalid username or password"]
+        session: ["Invalid username or password"],
+        pins: ["Title cannot be blank"]
     },
     session: { 
         currentUserId: 1
