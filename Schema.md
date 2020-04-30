@@ -71,7 +71,7 @@
 | `updated_at`     | datetime    | not null |
 * `board_id` references `boards`
 * `pin_id` references `pins`
-* index on `[:board_id, :pin_id]`
+* index on `[:board_id, :pin_id], unique: true`
 
 ## `comments`
 | column name      | datatype    | details|
